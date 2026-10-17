@@ -39,6 +39,7 @@ I also build **mobile apps** with React Native. When I'm not coding, you'll find
     <td align="right"><b>Libraries</b></td>
     <td>
       <img src="https://img.shields.io/badge/Framer%20Motion-4F46E5?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion" />
+      <img src="https://img.shields.io/badge/i18next-4F46E5?style=flat-square&logo=i18next&logoColor=white" alt="i18next" />
       <img src="https://img.shields.io/badge/PWA-4F46E5?style=flat-square&logo=pwa&logoColor=white" alt="PWA" />
     </td>
   </tr>
@@ -58,6 +59,7 @@ I also build **mobile apps** with React Native. When I'm not coding, you'll find
       <img src="https://img.shields.io/badge/Express-0F766E?style=flat-square&logo=express&logoColor=white" alt="Express" />
       <img src="https://img.shields.io/badge/Firebase-0F766E?style=flat-square&logo=firebase&logoColor=white" alt="Firebase" />
       <img src="https://img.shields.io/badge/MongoDB-0F766E?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+      <img src="https://img.shields.io/badge/Sanity-0F766E?style=flat-square&logo=sanity&logoColor=white" alt="Sanity" />
     </td>
   </tr>
   <tr>
@@ -65,6 +67,7 @@ I also build **mobile apps** with React Native. When I'm not coding, you'll find
     <td>
       <img src="https://img.shields.io/badge/Resend-B45309?style=flat-square&logo=resend&logoColor=white" alt="Resend" />
       <img src="https://img.shields.io/badge/Spotify%20API-B45309?style=flat-square&logo=spotify&logoColor=white" alt="Spotify API" />
+      <img src="https://img.shields.io/badge/Firebase%20Cloud%20Messaging-B45309?style=flat-square&logo=firebase&logoColor=white" alt="Firebase Cloud Messaging" />
     </td>
   </tr>
   <tr>
