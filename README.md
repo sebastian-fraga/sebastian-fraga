@@ -1,86 +1,95 @@
 <div align="center">
 
-  <h2>Sebastián Fraga</h2>
-  <p>Front-end developer · Building fast and polished digital experiences</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:3B0A8F&height=200&section=header&text=Sebasti%C3%A1n%20Fraga&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Front-end%20developer%20%C2%B7%20Fast%20%26%20polished%20digital%20experiences&descSize=16&descAlignY=58" alt="Sebastián Fraga" />
 
 ![Since 2024](https://img.shields.io/badge/Since%202024-Building%20with%20%E2%9D%A4%EF%B8%8F-8A2BE2?style=flat-square)
 &nbsp;
 ![Visitors](https://komarev.com/ghpvc/?username=sebastian-fraga&color=8A2BE2&style=flat-square)
 
-  <br/>
+<br/>
+
+I'm a **front-end developer** focused on modern web experiences, with an eye for **polished interfaces and attention to detail**.<br/>
+I also build **mobile apps** with React Native. When I'm not coding, you'll find me listening to music, watching '90s movies, or drinking coffee ☕
+
+<br/>
+
+### 🎧 Now playing
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31urbx5k2xompmhwj2qaiajwobpu&cover_image=true&theme=spotify-embed&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&mode=light&bar_color=53b14f&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=31urbx5k2xompmhwj2qaiajwobpu&redirect=true)
 
-</div>
-
----
-
-I'm a **front-end developer** focused on modern web experiences, with an eye for **polished interfaces and attention to detail**. I also build **mobile apps** with React Native. When I'm not coding, I'm usually listening to music, watching '90s movies, or drinking some coffee ☕
-
----
+<br/>
 
 ### 🛠️ Tech stack
 
-**Front-end**
+<table>
+  <tr>
+    <td align="right"><b>Front-end</b></td>
+    <td><img src="https://skillicons.dev/icons?i=html,css,js,ts,astro,react,tailwind,vite" alt="Front-end stack" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Mobile</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,androidstudio,gradle" alt="Mobile stack" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Backend & Cloud</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,firebase,mongodb,aws,vercel,netlify" alt="Backend and cloud stack" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Design</b></td>
+    <td><img src="https://skillicons.dev/icons?i=figma,ps,illustrator" alt="Design tools" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=vscode,git,github,powershell,npm,notion,windows" alt="Developer tools" /></td>
+  </tr>
+</table>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,astro,react,tailwind,vite" />
-</p>
-
-**Mobile**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,gradle,androidstudio" />
-</p>
-
-**Backend & Cloud**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,firebase,mongodb,aws,vercel,netlify" />
-</p>
-
-**Design & Tools**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=figma,ps,illustrator" />
-</p>
-
-**Others**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=vscode,git,github,powershell,npm,notion,windows" />
-</p>
-
----
+<br/>
 
 ### ⭐ Featured projects
 
-**Vice Club** — Modern GTA-inspired community platform built with Astro, vanilla components, and interactive UI systems.
+<table>
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <a href="https://viceclub.app"><img src="assets/viceclub.png" alt="Vice Club preview" /></a>
+      <h4>Vice Club</h4>
+      <p>Modern GTA-inspired community platform with interactive UI systems.</p>
+      <p><code>Astro</code></p>
+      <a href="https://viceclub.app"><img src="https://img.shields.io/badge/Website-8A2BE2?style=flat-square" alt="Website" /></a>
+      <a href="https://github.com/sebastian-fraga/viceclub"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white" alt="Source" /></a>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <a href="https://sebaweather.vercel.app/"><img src="assets/sebaweather.png" alt="SebaWeather preview" /></a>
+      <h4>SebaWeather</h4>
+      <p>Weather app with forecasts, current temperature, wind speed, and detailed conditions.</p>
+      <p><code>React</code> · <code>TypeScript</code></p>
+      <a href="https://sebaweather.vercel.app/"><img src="https://img.shields.io/badge/Website-8A2BE2?style=flat-square" alt="Website" /></a>
+      <a href="https://github.com/sebastian-fraga/sebaweather"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white" alt="Source" /></a>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <a href="https://lynk-plum.vercel.app/"><img src="assets/lynk.png" alt="Lynk preview" /></a>
+      <h4>Lynk</h4>
+      <p>Downloader for videos, music, and posts across popular social platforms.</p>
+      <p><code>React</code> · <code>TypeScript</code> · <code>Node.js</code></p>
+      <a href="https://lynk-plum.vercel.app/"><img src="https://img.shields.io/badge/Website-8A2BE2?style=flat-square" alt="Website" /></a>
+      <a href="https://github.com/sebastian-fraga/lynk"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white" alt="Source" /></a>
+    </td>
+  </tr>
+</table>
 
-[![Visit Website](https://img.shields.io/badge/Visit%20Website-8A2BE2?style=for-the-badge&logoColor=white)](https://viceclub.app)
-[![View Source](https://img.shields.io/badge/View%20Source-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sebastian-fraga/viceclub)
-
-
-**SebaWeather** — Weather app built with React and WeatherAPI, providing weather forecasts, current temperatures, wind speeds, and detailed weather conditions.
-
-[![Visit Website](https://img.shields.io/badge/Visit%20Website-8A2BE2?style=for-the-badge&logoColor=white)](https://sebaweather.vercel.app/)
-[![View Source](https://img.shields.io/badge/View%20Source-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sebastian-fraga/sebaweather)
-
-**Lynk** — Downloader app for videos, music, and posts across the most popular social media platforms.
-
-[![Visit Website](https://img.shields.io/badge/Visit%20Website-8A2BE2?style=for-the-badge&logoColor=white)](https://lynk-plum.vercel.app/)
-[![View Source](https://img.shields.io/badge/View%20Source-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sebastian-fraga/lynk)
----
+<br/>
 
 ### 🌐 Let's connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/sebasti%C3%A1n-fraga-b1131b24a)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:fragasebastian1@gmail.com)
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/T6T71RM9WX)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-8A2BE2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sebasti%C3%A1n-fraga-b1131b24a)
+[![Email](https://img.shields.io/badge/Email-8A2BE2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fragasebastian1@gmail.com)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-8A2BE2?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/T6T71RM9WX)
 
----
+<br/>
 
-<div align="center">
-  <sub>Thanks for visiting! If you like my work, feel free to ⭐ my repos.<br/>
-  Found a bug or have a suggestion? Open an issue. Feedback is always welcome :)</sub>
+<sub>Thanks for visiting! If you like my work, feel free to ⭐ my repos.<br/>
+Found a bug or have a suggestion? Open an issue. Feedback is always welcome :)</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:3B0A8F&height=100&section=footer" alt="" />
+
 </div>
