@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:3B0A8F&height=200&section=header&text=Sebasti%C3%A1n%20Fraga&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Front-end%20developer%20%C2%B7%20Fast%20%26%20polished%20digital%20experiences&descSize=16&descAlignY=58" alt="Sebastián Fraga" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:3B0A8F&height=200&section=header&text=Sebasti%C3%A1n%20Fraga&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Front-end%20developer%20%C2%B7%20Fast%20and%20polished%20digital%20experiences&descSize=16&descAlignY=58" alt="Sebastián Fraga" />
 
 ![Since 2024](https://img.shields.io/badge/Since%202024-Building%20with%20%E2%9D%A4%EF%B8%8F-8A2BE2?style=flat-square)
 &nbsp;
