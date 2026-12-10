@@ -1,32 +1,48 @@
 ---
+import GithubIcon from "../components/icons/GithubIcon";
+import LEDTicker from "../components/originkit/ui/pixel-led-display";
 import Layout from "../layouts/Layout.astro";
-
-import Header from "../components/Header.astro";
-import Footer from "../components/Footer.astro";
-
-import Home from "../sections/Home.astro";
-import Projects from "../sections/Projects.astro";
-import About from "../sections/About.astro";
-import Contact from "../sections/Contact.astro";
-
-import "../scripts/scroll-animations";
 ---
 
 <Layout>
-    <Header />
-    <main class="flex flex-col">
-        <section class="min-h-screen" id="home">
-            <Home />
-        </section>
-        <section class="min-h-screen" id="projects">
-            <Projects />
-        </section>
-        <section class="min-h-screen" id="about">
-            <About />
-        </section>
-        <section class="min-h-screen" id="contact">
-            <Contact />
-        </section>
-        <Footer />
+    <div class="absolute top-6 right-12">
+        <a
+            class="flex items-center gap-2.5 rounded-md border border-neutral-700 bg-neutral-900/80 px-5 py-2.5 font-[Mona_Sans] text-sm font-medium text-neutral-200 transition-colors duration-300 hover:border-neutral-500 hover:bg-neutral-800 hover:text-white"
+            href="https://github.com/sebastian-fraga"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            <GithubIcon client:load />
+            <span>GitHub</span>
+        </a>
+    </div>
+    <main class="flex flex-col items-center justify-center min-h-screen">
+        <LEDTicker
+            client:load
+            items={[
+                "EN CONSTRUCCION",
+                "UNDER CONSTRUCTION",
+                "EM CONSTRUCAO",
+                "IN COSTRUZIONE",
+                "IM AUFBAU",
+                "EN CONSTRUCTION",
+                "IN AANBOUW",
+                "W BUDOWIE",
+                "VE VYSTAVBE",
+                "VO VYSTAVBE",
+                "RAKENTEILLA",
+                "UNDER ARBEID",
+                "UNDER KONSTRUKTION",
+                "YAPIM ASAMASINDA",
+                "IN DEZVOLTARE",
+                "U IZGRADNJI",
+            ]}
+            separator="]     ["
+            speed={30}
+            textSize={60}
+            dotSize={6}
+            onColor="#ffffff"
+            glow={true}
+        />
     </main>
 </Layout>
