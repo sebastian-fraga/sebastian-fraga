@@ -1,6 +1,6 @@
 ---
-import "../styles/global.css";
 import "@fontsource-variable/figtree/wght.css";
+import "../styles/global.css";
 ---
 
 <!doctype html>
@@ -39,13 +39,11 @@ import "@fontsource-variable/figtree/wght.css";
                 }
             }
         </style>
+        <style>
+            @import url("https://fonts.googleapis.com/css2?family=Mona+Sans:ital,wght@0,200..900;1,200..900&display=swap");
+        </style>
     </head>
-    <body
-        class="bg-neutral-950 bg-[radial-gradient(ellipse_80%_80%_at_50%_-20%,rgba(120,119,198,0.3),rgba(255,255,255,0))] min-h-screen"
-    >
+    <body class="bg-neutral-950 bg-[radial-gradient(ellipse_80%_80%_at_50%_-20%,rgba(120,119,198,0.3),rgba(255,255,255,0))] min-h-screen relative">
         <slot />
     </body>
-    <script>
-        import "../scripts/scroll-animations.ts";
-    </script>
 </html>
