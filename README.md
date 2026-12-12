@@ -10,11 +10,11 @@
 <a href="https://linkedin.com/in/sebasti%C3%A1n-fraga-b1131b24a">
   <img src="https://img.shields.io/badge/linkedin-252526?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZmZmZiI+PHBhdGggZD0iTTE5IDNoLTE0Yy0xLjEgMC0yIC45LTIgMnYxNGMwIDEuMS45IDIgMiAyaDE0YzEuMSAwIDItLjkgMi0ydi0xNGMwLTEuMS0uOS0yLTItMnptLTExIDE0aC0zdi05aDN2OXptLTEuNS0xMC4zYy0xIDAtMS44LS44LTEuOC0xLjhTMDUuNSA1IDYuNSA1czEuOC44IDEuOCAxLjgtLjggMS44LTEuOCAxLjh6bTEyLjUgMTAuM2gtM3YtNC43YzAtMS4xLS4wMi0yLjUtMS41LTIuNS0xLjUgMC0xLjggMS4yLTEuOCAyLjR2NC44aC0zdi05aDIuOHYxLjJoLjA0Yy40LS43IDEuNC0xLjUgMi44LTEuNSAzIDAgMy42IDIgMy42IDQuNXY0Ljh6Ii8+PC9zdmc+&label=&labelColor=007ACC" alt="LinkedIn" />
 </a>
-&nbsp;
+&#32;
 <a href="mailto:fragasebastian1@gmail.com">
   <img src="https://img.shields.io/badge/email-252526?style=flat-square&logo=gmail&logoColor=FFFFFF&label=&labelColor=007ACC" alt="Email" />
 </a>
-&nbsp;
+&#32;
 <a href="https://ko-fi.com/T6T71RM9WX">
   <img src="https://img.shields.io/badge/ko--fi-252526?style=flat-square&logo=ko-fi&logoColor=FFFFFF&label=&labelColor=007ACC" alt="Ko-fi" />
 </a>
@@ -33,13 +33,13 @@ When I'm not coding, you'll probably find me listening to New Wave music, watchi
 
 <div align="center">
   <a href="https://gitshine.com/stats/sebastian-fraga">
-    <img src="https://gitshine.com/card/sebastian-fraga?theme=light&layout=compact" width="70%" alt="GitHub activity" />
+    <img src="https://gitshine.com/card/sebastian-fraga?theme=light&layout=compact" width="100%" alt="GitHub activity" />
   </a>
 
   <br/>
 
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31urbx5k2xompmhwj2qaiajwobpu&redirect=true">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31urbx5k2xompmhwj2qaiajwobpu&cover_image=true&theme=spotify-embed&show_offline=true&background_color=000000&interchange=false&profanity=false&hide_remaster=true&mode=light&bar_color=53b14f&bar_color_cover=true" width="70%" alt="Spotify activity" />
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31urbx5k2xompmhwj2qaiajwobpu&cover_image=true&theme=spotify-embed&show_offline=true&background_color=000000&interchange=false&profanity=false&hide_remaster=true&mode=light&bar_color=53b14f&bar_color_cover=true" width="100%" alt="Spotify activity" />
   </a>
 </div>
 
