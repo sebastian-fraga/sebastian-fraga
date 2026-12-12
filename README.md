@@ -33,12 +33,12 @@ I also build **mobile apps** with React Native. When I'm not coding, you'll find
 <br/>
 
 <div align="center">
-  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31urbx5k2xompmhwj2qaiajwobpu&redirect=true">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31urbx5k2xompmhwj2qaiajwobpu&cover_image=true&theme=spotify-embed&show_offline=true&background_color=000000&interchange=false&profanity=false&hide_remaster=true&mode=light&bar_color=53b14f&bar_color_cover=true" width="49%" alt="Spotify activity" />
-  </a>
-  &nbsp;
   <a href="https://gitshine.com/stats/sebastian-fraga">
-    <img src="https://gitshine.com/card/sebastian-fraga?theme=light&layout=compact" width="38%" alt="GitHub activity" />
+    <img align="middle" src="https://gitshine.com/card/sebastian-fraga?theme=light&layout=compact" width="56%" alt="GitHub activity" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31urbx5k2xompmhwj2qaiajwobpu&redirect=true">
+    <img align="middle" src="https://spotify-github-profile.kittinanx.com/api/view?uid=31urbx5k2xompmhwj2qaiajwobpu&cover_image=true&theme=spotify-embed&show_offline=true&background_color=000000&interchange=false&profanity=false&hide_remaster=true&mode=light&bar_color=53b14f&bar_color_cover=true" width="40%" alt="Spotify activity" />
   </a>
 </div>
 
