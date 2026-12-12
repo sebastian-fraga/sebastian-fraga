@@ -32,7 +32,7 @@ I also build **mobile apps** with React Native. When I'm not coding, you'll find
 
 <br/>
 
-<table>
+<table border="0">
   <tr>
     <td width="49%" align="center" valign="top">
   <br/><br/>
@@ -57,7 +57,7 @@ I also build **mobile apps** with React Native. When I'm not coding, you'll find
 
 ### TECH STACK
 
-<table>
+<table border="0">
   <tr>
     <td>
       <img src="./public/readme/stack/languages.png" alt="Languages" width="100%" />
