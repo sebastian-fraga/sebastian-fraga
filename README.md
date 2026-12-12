@@ -32,67 +32,37 @@ I also build **mobile apps** with React Native. When I'm not coding, you'll find
 
 <br/>
 
-<table border="0">
-  <tr>
-    <td width="49%" align="center" valign="top">
-  <br/><br/>
-  <p align="center">
+<div align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31urbx5k2xompmhwj2qaiajwobpu&redirect=true">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31urbx5k2xompmhwj2qaiajwobpu&cover_image=true&theme=spotify-embed&show_offline=true&background_color=000000&interchange=false&profanity=false&hide_remaster=true&mode=light&bar_color=53b14f&bar_color_cover=true">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31urbx5k2xompmhwj2qaiajwobpu&cover_image=true&theme=spotify-embed&show_offline=true&background_color=000000&interchange=false&profanity=false&hide_remaster=true&mode=light&bar_color=53b14f&bar_color_cover=true" width="49%" alt="Spotify activity" />
   </a>
-</p>
-</td>
-    <td width="49%" align="center" valign="top">
-      <br/><br/>
-      <a href="https://gitshine.com/stats/sebastian-fraga">
-        <img
-          src="https://gitshine.com/card/sebastian-fraga?theme=light&layout=compact"
-          width="100%"
-          alt="GitHub activity"
-        />
-      </a>
-    </td>
-  </tr>
-</table>
-
-### TECH STACK
-
-<table border="0">
-  <tr>
-    <td>
-      <img src="./public/readme/stack/languages.png" alt="Languages" width="100%" />
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <img src="./public/readme/stack/frontend.png" alt="Frontend" width="100%" />
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <img src="./public/readme/stack/backend-and-data.png" alt="Backend & Data" width="100%" />
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <img src="./public/readme/stack/cloud.png" alt="Cloud & Integrations" width="100%" />
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <img src="./public/readme/stack/tools.png" alt="Tools & Workflow" width="100%" />
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <img src="./public/readme/stack/design.png" alt="Design" width="100%" />
-    </td>
-  </tr>
-</table>
+  &nbsp;
+  <a href="https://gitshine.com/stats/sebastian-fraga">
+    <img src="https://gitshine.com/card/sebastian-fraga?theme=light&layout=compact" width="38%" alt="GitHub activity" />
+  </a>
+</div>
 
 <br/>
 
-### FEATURED PROJECTS
+## TECH STACK
+
+<div align="center">
+  <img src="./public/readme/stack/languages.png" alt="Languages" width="100%" />
+  <br/><br/>
+  <img src="./public/readme/stack/frontend.png" alt="Frontend" width="100%" />
+  <br/><br/>
+  <img src="./public/readme/stack/backend-and-data.png" alt="Backend & Data" width="100%" />
+  <br/><br/>
+  <img src="./public/readme/stack/cloud.png" alt="Cloud & Integrations" width="100%" />
+  <br/><br/>
+  <img src="./public/readme/stack/tools.png" alt="Tools & Workflow" width="100%" />
+  <br/><br/>
+  <img src="./public/readme/stack/design.png" alt="Design" width="100%" />
+</div>
+
+<br/>
+
+## FEATURED PROJECTS
 
 <table>
   <tr>
