@@ -32,21 +32,28 @@ I also build **mobile apps** with React Native. When I'm not coding, you'll find
 
 <br/>
 
-<div align="center">
-  <sub>currently listening</sub>
-  <br />
-  <br />
-<a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31urbx5k2xompmhwj2qaiajwobpu&redirect=true">
-  <img
-    src="https://spotify-github-profile.kittinanx.com/api/view?uid=31urbx5k2xompmhwj2qaiajwobpu&cover_image=true&theme=spotify-embed&show_offline=false&background_color=181818&interchange=false&profanity=false&hide_remaster=false&mode=light&bar_color=007ACC&bar_color_cover=false"
-    width="300"
-    alt="Spotify currently playing"
-  />
-</a>
-
-</div>
-
-<br/><br/>
+<table>
+  <tr>
+    <td width="49%" align="center" valign="top">
+  <br/><br/>
+  <p align="center">
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31urbx5k2xompmhwj2qaiajwobpu&redirect=true">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31urbx5k2xompmhwj2qaiajwobpu&cover_image=true&theme=spotify-embed&show_offline=true&background_color=000000&interchange=false&profanity=false&hide_remaster=true&mode=light&bar_color=53b14f&bar_color_cover=true">
+  </a>
+</p>
+</td>
+    <td width="49%" align="center" valign="top">
+      <br/><br/>
+      <a href="https://gitshine.com/stats/sebastian-fraga">
+        <img
+          src="https://gitshine.com/card/sebastian-fraga?theme=light&layout=compact"
+          width="100%"
+          alt="GitHub activity"
+        />
+      </a>
+    </td>
+  </tr>
+</table>
 
 ### TECH STACK
 
