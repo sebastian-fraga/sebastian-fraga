@@ -1,22 +1,22 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=181818&height=155&section=header&text=Sebasti%C3%A1n%20Fraga&fontSize=42&fontColor=E4E4E7&fontAlignY=44&desc=FRONT-END%20DEVELOPER%20%C2%B7%20UI%2FUX&descSize=13&descColor=007ACC&descAlignY=74" alt="Sebastián Fraga" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=007ACC&height=155&section=header&text=Sebasti%C3%A1n%20Fraga&fontSize=46&fontColor=E4E4E7&fontAlignY=52&desc=FRONT-END%20DEVELOPER%20%C2%B7%20UI%2FUX&descSize=13&descColor=007ACC&descAlignY=74" alt="Sebastián Fraga" width="100%" />
 <br/><br/>
 
-![Since 2025](https://img.shields.io/badge/SINCE-2025-252526?style=flat-square&labelColor=007ACC)
+![Since 2025](https://img.shields.io/badge/since-2025-252526?style=flat-square&labelColor=007ACC)
 &nbsp;
-![Visitors](https://komarev.com/ghpvc/?username=sebastian-fraga&label=VIEWS&color=252526&labelColor=007ACC&style=flat-square)
+![Visitors](https://komarev.com/ghpvc/?username=sebastian-fraga&label=profile%20views&color=252526&labelColor=007ACC&style=flat-square)
 
 <a href="https://linkedin.com/in/sebasti%C3%A1n-fraga-b1131b24a">
-  <img src="https://img.shields.io/badge/LinkedIn-252526?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZmZmZiI+PHBhdGggZD0iTTE5IDNoLTE0Yy0xLjEgMC0yIC45LTIgMnYxNGMwIDEuMS45IDIgMiAyaDE0YzEuMSAwIDItLjkgMi0ydi0xNGMwLTEuMS0uOS0yLTItMnptLTExIDE0aC0zdi05aDN2OXptLTEuNS0xMC4zYy0xIDAtMS44LS44LTEuOC0xLjhTMDUuNSA1IDYuNSA1czEuOC44IDEuOCAxLjgtLjggMS44LTEuOCAxLjh6bTEyLjUgMTAuM2gtM3YtNC43YzAtMS4xLS4wMi0yLjUtMS41LTIuNS0xLjUgMC0xLjggMS4yLTEuOCAyLjR2NC44aC0zdi05aDIuOHYxLjJoLjA0Yy40LS43IDEuNC0xLjUgMi44LTEuNSAzIDAgMy42IDIgMy42IDQuNXY0Ljh6Ii8+PC9zdmc+&label=&labelColor=007ACC" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/linkedin-252526?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZmZmZiI+PHBhdGggZD0iTTE5IDNoLTE0Yy0xLjEgMC0yIC45LTIgMnYxNGMwIDEuMS45IDIgMiAyaDE0YzEuMSAwIDItLjkgMi0ydi0xNGMwLTEuMS0uOS0yLTItMnptLTExIDE0aC0zdi05aDN2OXptLTEuNS0xMC4zYy0xIDAtMS44LS44LTEuOC0xLjhTMDUuNSA1IDYuNSA1czEuOC44IDEuOCAxLjgtLjggMS44LTEuOCAxLjh6bTEyLjUgMTAuM2gtM3YtNC43YzAtMS4xLS4wMi0yLjUtMS41LTIuNS0xLjUgMC0xLjggMS4yLTEuOCAyLjR2NC44aC0zdi05aDIuOHYxLjJoLjA0Yy40LS43IDEuNC0xLjUgMi44LTEuNSAzIDAgMy42IDIgMy42IDQuNXY0Ljh6Ii8+PC9zdmc+&label=&labelColor=007ACC" alt="LinkedIn" />
 </a>
 &nbsp;
 <a href="mailto:fragasebastian1@gmail.com">
-  <img src="https://img.shields.io/badge/Email-252526?style=flat-square&logo=gmail&logoColor=FFFFFF&label=&labelColor=007ACC" alt="Email" />
+  <img src="https://img.shields.io/badge/email-252526?style=flat-square&logo=gmail&logoColor=FFFFFF&label=&labelColor=007ACC" alt="Email" />
 </a>
 &nbsp;
 <a href="https://ko-fi.com/T6T71RM9WX">
-  <img src="https://img.shields.io/badge/Ko--fi-252526?style=flat-square&logo=ko-fi&logoColor=FFFFFF&label=&labelColor=007ACC" alt="Ko-fi" />
+  <img src="https://img.shields.io/badge/ko--fi-252526?style=flat-square&logo=ko-fi&logoColor=FFFFFF&label=&labelColor=007ACC" alt="Ko-fi" />
 </a>
 
 </div>
