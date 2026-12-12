@@ -1,14 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=181818&height=150&section=header&text=Sebasti%C3%A1n%20Fraga&fontSize=44&fontColor=D4D4D4&fontAlignY=45&desc=FRONT-END%20DEVELOPER&descSize=13&descColor=007ACC&descAlignY=72" alt="Sebastián Fraga" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=181818&height=155&section=header&text=Sebasti%C3%A1n%20Fraga&fontSize=42&fontColor=E4E4E7&fontAlignY=44&desc=FRONT-END%20DEVELOPER%20%C2%B7%20UI%2FUX&descSize=13&descColor=007ACC&descAlignY=74" alt="Sebastián Fraga" width="100%" />
+<br/><br/>
 
-![Since 2025](https://img.shields.io/badge/SINCE-2025-007ACC?style=flat-square)
+![Since 2025](https://img.shields.io/badge/SINCE-2025-252526?style=flat-square&labelColor=007ACC)
 &nbsp;
-![Visitors](https://komarev.com/ghpvc/?username=sebastian-fraga&color=007ACC&style=flat-square)
-
-</div>
-
-<div align="center">
+![Visitors](https://komarev.com/ghpvc/?username=sebastian-fraga&label=VIEWS&color=252526&labelColor=007ACC&style=flat-square)
 
 <a href="https://linkedin.com/in/sebasti%C3%A1n-fraga-b1131b24a">
   <img src="https://img.shields.io/badge/LinkedIn-252526?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZmZmZiI+PHBhdGggZD0iTTE5IDNoLTE0Yy0xLjEgMC0yIC45LTIgMnYxNGMwIDEuMS45IDIgMiAyaDE0YzEuMSAwIDItLjkgMi0ydi0xNGMwLTEuMS0uOS0yLTItMnptLTExIDE0aC0zdi05aDN2OXptLTEuNS0xMC4zYy0xIDAtMS44LS44LTEuOC0xLjhTMDUuNSA1IDYuNSA1czEuOC44IDEuOCAxLjgtLjggMS44LTEuOCAxLjh6bTEyLjUgMTAuM2gtM3YtNC43YzAtMS4xLS4wMi0yLjUtMS41LTIuNS0xLjUgMC0xLjggMS4yLTEuOCAyLjR2NC44aC0zdi05aDIuOHYxLjJoLjA0Yy40LS43IDEuNC0xLjUgMi44LTEuNSAzIDAgMy42IDIgMy42IDQuNXY0Ljh6Ii8+PC9zdmc+&label=&labelColor=007ACC" alt="LinkedIn" />
@@ -26,9 +23,11 @@
 
 <br/>
 
-I'm a **front-end developer** focused on modern web experiences, with an eye for **polished interfaces and attention to detail**.
+Hi! 👋🏻 Welcome to my profile. I'm a **front-end developer** focused on building modern web experiences. I enjoy creating clean interfaces, thoughtful micro-interactions, and paying close attention to the details that **shape the UI and UX**.
 
-I also build **mobile apps** with React Native. When I'm not coding, you'll find me listening to music, watching '90s movies, or drinking coffee.
+I'm particularly interested in **code quality, optimization, and performance**, while keeping my projects clean, organized, and maintainable.
+
+When I'm not coding, you'll probably find me listening to New Wave music, watching '90s movies, or enjoying a good coffee ☕
 
 <br/>
 
