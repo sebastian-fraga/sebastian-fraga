@@ -32,12 +32,6 @@ When I'm not coding, you'll probably find me listening to New Wave music, watchi
 <br/>
 
 <div align="center">
-  <a href="https://gitshine.com/stats/sebastian-fraga">
-    <img src="https://gitshine.com/card/sebastian-fraga?theme=light&layout=compact" width="720" alt="GitHub activity" />
-  </a>
-
-  <br/>
-
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31urbx5k2xompmhwj2qaiajwobpu&redirect=true">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31urbx5k2xompmhwj2qaiajwobpu&cover_image=true&theme=spotify-embed&show_offline=true&background_color=000000&interchange=false&profanity=false&hide_remaster=true&mode=light&bar_color=53b14f&bar_color_cover=true" width="720" alt="Spotify activity" />
   </a>
