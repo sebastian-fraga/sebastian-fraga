@@ -1,0 +1,28 @@
+---
+import "@fontsource-variable/host-grotesk";
+import "../styles/global.css";
+---
+
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width" />
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+        <link rel="icon" href="/favicon.ico" />
+        <meta name="generator" content={Astro.generator} />
+        <title>Portfolio de Sebastián Fraga</title>
+    </head>
+    <body class="relative min-h-screen">
+        <div
+            class="fixed inset-0 pointer-events-none"
+            style={{
+                backgroundImage:
+                    "radial-gradient(circle at 50% 40%, rgba(255,214,10,0.22), transparent 55%)",
+            }}
+        />
+        <div class="relative z-10">
+            <slot />
+        </div>
+    </body>
+</html>
