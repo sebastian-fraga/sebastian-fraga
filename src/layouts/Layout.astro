@@ -1,5 +1,5 @@
 ---
-import "@fontsource-variable/figtree/wght.css";
+import "@fontsource-variable/host-grotesk";
 import "../styles/global.css";
 ---
 
@@ -12,38 +12,8 @@ import "../styles/global.css";
         <link rel="icon" href="/favicon.ico" />
         <meta name="generator" content={Astro.generator} />
         <title>Portfolio de Sebastián Fraga</title>
-        <style>
-            body {
-                --sb-track-color: #232e33;
-                --sb-thumb-color: #ffba7a;
-                --sb-size: 5px;
-            }
-
-            body::-webkit-scrollbar {
-                width: var(--sb-size);
-            }
-
-            body::-webkit-scrollbar-track {
-                background: var(--sb-track-color);
-                border-radius: 3px;
-            }
-
-            body::-webkit-scrollbar-thumb {
-                background: var(--sb-thumb-color);
-                border-radius: 3px;
-            }
-
-            @supports not selector(::-webkit-scrollbar) {
-                body {
-                    scrollbar-color: var(--sb-thumb-color) var(--sb-track-color);
-                }
-            }
-        </style>
-        <style>
-            @import url("https://fonts.googleapis.com/css2?family=Mona+Sans:ital,wght@0,200..900;1,200..900&display=swap");
-        </style>
     </head>
-    <body class="bg-neutral-950 bg-[radial-gradient(ellipse_80%_80%_at_50%_-20%,rgba(120,119,198,0.3),rgba(255,255,255,0))] min-h-screen relative">
+    <body class="bg-neutral-50 bg-[radial-gradient(ellipse_80%_80%_at_50%_-20%,rgba(120,119,198,0.15),rgba(255,255,255,0))] min-h-screen relative">
         <slot />
     </body>
 </html>
