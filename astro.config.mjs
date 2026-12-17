@@ -5,6 +5,8 @@ import vercel from "@astrojs/vercel";
 
 import react from "@astrojs/react";
 
+import mdx from "@astrojs/mdx";
+
 export default defineConfig({
   adapter: vercel(),
   output: "server",
@@ -16,5 +18,5 @@ export default defineConfig({
     plugins: [tailwindcss()],
   },
 
-  integrations: [react()],
+  integrations: [react(), mdx()],
 });
