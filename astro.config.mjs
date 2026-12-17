@@ -1,22 +1,11 @@
-// @ts-check
-import { defineConfig } from "astro/config";
-import tailwindcss from "@tailwindcss/vite";
-import vercel from "@astrojs/vercel";
-
-import react from "@astrojs/react";
-
 import mdx from "@astrojs/mdx";
+import react from "@astrojs/react";
+import tailwindcss from "@tailwindcss/vite";
+import { defineConfig } from "astro/config";
 
 export default defineConfig({
-  adapter: vercel(),
-  output: "server",
-
-  vite: {
-    server: {
-      allowedHosts: ["tephritic-mari-breezy.ngrok-free.dev"],
+    integrations: [react(), mdx()],
+    vite: {
+        plugins: [tailwindcss()],
     },
-    plugins: [tailwindcss()],
-  },
-
-  integrations: [react(), mdx()],
 });
