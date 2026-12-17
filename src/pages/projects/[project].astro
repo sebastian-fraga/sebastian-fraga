@@ -1,0 +1,51 @@
+---
+export const prerender = true;
+
+import type { CollectionEntry } from "astro:content";
+import { getCollection, render } from "astro:content";
+import ProjectBreadcrumbs from "../../components/sections/project-details/ProjectBreadcrumbs.tsx";
+import ProjectMainButtons from "../../components/sections/project-details/ProjectMainButtons";
+import ProjectMainStats from "../../components/sections/project-details/ProjectMainStats";
+import ProjectMainText from "../../components/sections/project-details/ProjectMainText";
+import ProjectLayout from "../../layouts/ProjectLayout.astro";
+import { getLastUpdate } from "../../lib/github";
+
+export async function getStaticPaths() {
+    const projects: CollectionEntry<"projects">[] =
+        await getCollection("projects");
+
+    return Promise.all(
+        projects.map(async (project) => ({
+            params: { project: project.id },
+            props: {
+                project,
+                lastUpdate: await getLastUpdate(project.data.links.repository),
+            },
+        })),
+    );
+}
+
+const { project, lastUpdate } = Astro.props;
+const { Content } = await render(project);
+---
+
+<ProjectLayout>
+    <main
+        class="text-slate-900 grid grid-cols-2 max-w-7xl w-full mx-auto px-20 items-start mt-30 justify-center min-h-screen"
+        style={`--accent-color: ${project.data.accentColor}`}
+    >
+        <section>
+            <ProjectBreadcrumbs project={project} />
+        </section>
+
+        <section class="flex flex-col gap-6">
+            <ProjectMainText project={project} />
+            <ProjectMainButtons links={project.data.links} />
+            <ProjectMainStats
+                stats={project.data.stats}
+                lastUpdate={lastUpdate}
+            />
+            <Content />
+        </section>
+    </main>
+</ProjectLayout>
