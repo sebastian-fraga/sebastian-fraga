@@ -8,6 +8,7 @@ import {
 interface AnchorButtonProps {
     type: "anchor";
     href: string;
+    target?: "_blank";
     children?: ReactNode;
     classType: "primary" | "secondary";
 }
@@ -33,7 +34,7 @@ export default function Button(props: ButtonProps) {
         return (
             <a
                 href={props.href}
-                target="_blank"
+                target={props.target}
                 rel="noopener noreferrer"
                 className={className}
             >
