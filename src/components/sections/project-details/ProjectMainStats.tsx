@@ -1,3 +1,4 @@
+import { formatRelativeDate } from "../../../lib/github";
 import type { ProjectStats } from "../../../types/projectStats";
 
 interface Props {
@@ -7,51 +8,53 @@ interface Props {
 
 export default function ProjectMainStats({ stats, lastUpdate }: Props) {
     const items = [
-        { label: "Lanzamiento", value: stats.releaseDate, type: "text" },
+        { label: "Lanzamiento", value: stats.releaseDate },
         {
             label: "Última actualización",
-            value: lastUpdate
-                ? new Intl.DateTimeFormat("es-AR", {
-                      day: "2-digit",
-                      month: "short",
-                      year: "numeric",
-                  }).format(new Date(lastUpdate))
-                : undefined,
-            type: "text",
+            value: lastUpdate ? formatRelativeDate(lastUpdate) : undefined,
         },
-        { label: "Usuarios", value: stats.users, type: "text" },
-        { label: "Idiomas", value: stats.languages, type: "languages" },
-    ].filter((item) => item.value);
+        { label: "Usuarios mensuales", value: stats.users },
+        { label: "Idiomas", value: stats.languages },
+    ].filter((item) =>
+        Array.isArray(item.value)
+            ? item.value.length > 0
+            : item.value != null && item.value !== "",
+    );
+
+    if (items.length === 0) return null;
 
     return (
-        <div className="bg-[color-mix(in_srgb,var(--accent-color),white_60%)] px-6 py-4 rounded-2xl flex flex-col gap-2">
-            <span className="font-medium text-lg">Estadísticas</span>
+        <div className="bg-[color-mix(in_srgb,var(--accent-color),white_60%)] px-6 py-4 rounded-2xl flex flex-col gap-4 shadow-xl">
+            <h3 className="font-medium text-xl">Estadísticas</h3>
 
-            <div className="grid grid-cols-2 gap-y-4">
+            <dl className="grid grid-cols-2 gap-x-4 gap-y-6">
                 {items.map((item) => (
                     <div key={item.label} className="flex flex-col">
-                        <span className="font-thin text-sm">{item.label}</span>
+                        <dt className="font-light text-sm">{item.label}</dt>
 
-                        {Array.isArray(item.value) ? (
-                            <div className="flex items-center gap-2">
-                                {item.value.map((language) => (
-                                    <img
-                                        key={language.id}
-                                        src={`https://flagcdn.com/${language.id}.svg`}
-                                        alt={language.label}
-                                        title={language.label}
-                                        className="w-8 h-5 object-cover rounded-md border border-black"
-                                    />
-                                ))}
-                            </div>
-                        ) : (
-                            <span className="font-medium tracking-tight">
-                                {item.value}
-                            </span>
-                        )}
+                        <dd className="font-medium tracking-tight">
+                            {Array.isArray(item.value) ? (
+                                <ul className="flex flex-wrap items-center gap-2">
+                                    {item.value.map((language) => (
+                                        <li key={language.id}>
+                                            <img
+                                                src={`https://flagcdn.com/${language.id}.svg`}
+                                                alt={language.label}
+                                                title={language.label}
+                                                width={36}
+                                                height={24}
+                                                className="w-9 h-6 object-cover rounded-sm border border-black"
+                                            />
+                                        </li>
+                                    ))}
+                                </ul>
+                            ) : (
+                                item.value
+                            )}
+                        </dd>
                     </div>
                 ))}
-            </div>
+            </dl>
         </div>
     );
 }
