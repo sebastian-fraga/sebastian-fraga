@@ -8,6 +8,7 @@ const projects = defineCollection({
         pattern: "**/*.mdx",
     }),
     schema: z.object({
+        id: z.string(),
         title: z.string(),
         description: z.string(),
         accentColor: z.string(),
@@ -15,6 +16,7 @@ const projects = defineCollection({
             website: z.string().url().optional(),
             repository: z.string().url().optional(),
         }),
+        stack: z.array(z.string()),
         stats: z.object({
             releaseDate: z.string().optional(),
             users: z.string().optional(),
@@ -27,6 +29,14 @@ const projects = defineCollection({
                 )
                 .optional(),
         }),
+        screenshots: z
+            .array(
+                z.object({
+                    file: z.string(),
+                    label: z.string(),
+                }),
+            )
+            .default([]),
     }),
 });
 
