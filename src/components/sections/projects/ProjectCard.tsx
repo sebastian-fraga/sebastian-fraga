@@ -135,6 +135,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
                         type="anchor"
                         classType="primary"
                         href={project.link}
+                        target="_blank"
                     >
                         Ver proyecto
                         <IconArrowUpRight
