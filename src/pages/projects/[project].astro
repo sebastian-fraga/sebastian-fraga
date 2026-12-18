@@ -4,9 +4,12 @@ export const prerender = true;
 import type { CollectionEntry } from "astro:content";
 import { getCollection, render } from "astro:content";
 import ProjectBreadcrumbs from "../../components/sections/project-details/ProjectBreadcrumbs.tsx";
+import ProjectGallery from "../../components/sections/project-details/ProjectGallery";
 import ProjectMainButtons from "../../components/sections/project-details/ProjectMainButtons";
 import ProjectMainStats from "../../components/sections/project-details/ProjectMainStats";
 import ProjectMainText from "../../components/sections/project-details/ProjectMainText";
+import ProjectStack from "../../components/sections/project-details/ProjectStack";
+import ProjectSuggestions from "../../components/sections/project-details/ProjectSuggestions";
 import ProjectLayout from "../../layouts/ProjectLayout.astro";
 import { getLastUpdate } from "../../lib/github";
 
@@ -20,27 +23,39 @@ export async function getStaticPaths() {
             props: {
                 project,
                 lastUpdate: await getLastUpdate(project.data.links.repository),
+                suggestions: projects
+                    .filter((p) => p.id !== project.id)
+                    .slice(0, 3)
+                    .map((p) => ({ id: p.id, name: p.data.title })),
             },
         })),
     );
 }
 
-const { project, lastUpdate } = Astro.props;
+const { project, lastUpdate, suggestions } = Astro.props;
 const { Content } = await render(project);
 ---
 
 <ProjectLayout>
     <main
-        class="text-slate-900 grid grid-cols-2 max-w-7xl w-full mx-auto px-20 items-start mt-30 justify-center min-h-screen"
+        class="text-slate-900 grid grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] max-w-7xl w-full mx-auto px-20 items-start mt-20 justify-center gap-x-20 min-h-screen"
         style={`--accent-color: ${project.data.accentColor}`}
     >
-        <section>
+        <aside class="min-w-0">
             <ProjectBreadcrumbs project={project} />
-        </section>
+            <ProjectGallery
+                client:load
+                projectId={project.id}
+                screenshots={project.data.screenshots}
+            />
+            <div class="w-full h-px bg-black/10 mt-8 mb-4" />
+            <ProjectSuggestions projects={suggestions} />
+        </aside>
 
-        <section class="flex flex-col gap-6">
+        <section class="flex flex-col gap-8 min-w-0">
             <ProjectMainText project={project} />
             <ProjectMainButtons links={project.data.links} />
+            <ProjectStack stack={project.data.stack} client:load />
             <ProjectMainStats
                 stats={project.data.stats}
                 lastUpdate={lastUpdate}
