@@ -1,42 +1,50 @@
-import { IconArrowUpRight, IconBrandGithubFilled } from "@tabler/icons-react";
+import { IconArrowUpRight, IconCode } from "@tabler/icons-react";
 
 interface Props {
     links: {
         website?: string;
         repository?: string;
-        demo?: string;
     };
 }
 
-export default function ProjectMainButtons({ links }: Props) {
-    const anchorClasses =
-        "text-base rounded-full px-6 py-4 flex items-center justify-center gap-2.5";
+const baseClasses =
+    "group text-base rounded-full px-6 py-3.5 flex items-center justify-center gap-2.5 transition duration-200 active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-black";
 
-    const anchorPrimaryClasses = "bg-black text-white flex-1";
-    const anchorSecondaryClasses = "border border-black/20";
+const primaryClasses = "bg-black text-white flex-1 hover:bg-black/80";
+const secondaryClasses =
+    "border border-black/20 hover:border-black/50 hover:bg-black/5";
+
+export default function ProjectMainButtons({ links }: Props) {
+    const { website, repository } = links;
+
+    if (!website && !repository) return null;
 
     return (
-        <div className="flex items-center gap-2 mt-4">
-            {links.website && (
+        <div className="flex items-center gap-2 mt-2">
+            {website && (
                 <a
-                    href={links.website}
+                    href={website}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className={`${anchorClasses} ${anchorSecondaryClasses}`}
+                    className={`${baseClasses} ${primaryClasses}`}
                 >
                     <span>Ver página</span>
-                    <IconArrowUpRight size={18} />
+                    <IconArrowUpRight
+                        size={18}
+                        aria-hidden="true"
+                        className="transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                    />
                 </a>
             )}
 
-            {links.repository && (
+            {repository && (
                 <a
-                    href={links.repository}
+                    href={repository}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className={`${anchorClasses} ${anchorPrimaryClasses}`}
+                    className={`${baseClasses} ${website ? secondaryClasses : primaryClasses}`}
                 >
-                    <IconBrandGithubFilled size={18} />
+                    <IconCode size={18} aria-hidden="true" />
                     <span>Código fuente</span>
                 </a>
             )}
